@@ -1,0 +1,19 @@
+[
+  { "cat": "item", "num": "01", "img": "img/42.jpg", "title": "파워존 테트리스 멀티탭 3구", "desc": "23,300원 · 놓기 전 체크 5가지", "url": "https://blog.naver.com/picknote012/224499713860" },
+  { "cat": "item", "num": "02", "img": "img/18.jpg", "title": "다이슨 가습 공청기 PH2", "desc": "물통·필터 관리 실사용 정리", "url": "https://blog.naver.com/picknote012/224511458003" },
+  { "cat": "item", "num": "03", "img": "img/17.jpg", "title": "전기요 1인·2인 선택법", "desc": "겨울밤 난방비·주의사항 비교", "url": "https://blog.naver.com/picknote012/224515949115" },
+  { "cat": "item", "num": "04", "img": "img/12.jpg", "title": "가습기 4L 밤샘 사용기", "desc": "물 안 떨어지는 용량 기준", "url": "https://blog.naver.com/picknote012/224515920625" },
+  { "cat": "item", "num": "05", "img": "img/06.jpg", "title": "전자레인지 20L 크기 비교", "desc": "자취방·좁은 주방 적합 여부", "url": "https://blog.naver.com/picknote012/224515940513" },
+  { "cat": "item", "num": "06", "img": "img/05.jpg", "title": "냉장고 옆면 자석 선반", "desc": "빈 공간 수납·하중 체크", "url": "https://blog.naver.com/picknote012/224518932699" },
+  { "cat": "item", "num": "07", "img": "img/02.jpg", "title": "아기비데 2개 비교", "desc": "세면대 두께부터 재세요", "url": "https://blog.naver.com/picknote012/224519974979" },
+  { "cat": "item", "num": "08", "img": "img/16.jpg", "title": "일룸 에디키즈 전면책장", "desc": "아이 방 배치·수납 후기", "url": "https://blog.naver.com/picknote012/224511463915" },
+  { "cat": "item", "num": "09", "img": "img/14.jpg", "title": "뽀로로 노래방 체크 5가지", "desc": "16개월 집콕 놀이용 비교", "url": "https://blog.naver.com/picknote012/224517417518" },
+  { "cat": "item", "num": "10", "img": "img/26.jpg", "title": "DJI Mic Mini 송신기 단품", "desc": "무게 10g · 사면 좋은 사람", "url": "https://blog.naver.com/picknote012/224510123755" },
+  { "cat": "item", "num": "11", "img": "img/22.jpg", "title": "다이슨 에어랩 코안다 2x", "desc": "색상·가격·구성 비교 정리", "url": "https://blog.naver.com/picknote012/224510143021" },
+  { "cat": "item", "num": "12", "img": "img/20.jpg", "title": "아이폰 17 Pro 실버", "desc": "색상별 가격·용량 선택법", "url": "https://blog.naver.com/picknote012/224510157346" },
+  { "cat": "item", "num": "13", "img": "img/21.jpg", "title": "필립스 면도기 7000 세트", "desc": "세트 구성·선물용 체크", "url": "https://blog.naver.com/picknote012/224510152009" },
+  { "cat": "travel", "num": "T01", "img": "img/tr_tokyo.jpg", "title": "도쿄 타투 가능 노천 온천", "desc": "오시아게 출발 90분 코스", "url": "https://blog.naver.com/picknote012/224532664781" },
+  { "cat": "travel", "num": "T02", "img": "img/tr_manila.jpg", "title": "마닐라 팍상한 폭포 투어", "desc": "방카 타고 동굴까지 데이투어", "url": "https://blog.naver.com/picknote012/224532633612" },
+  { "cat": "travel", "num": "T03", "img": "img/tr_angkor.jpg", "title": "씨엠립 앙코르와트 3박5일", "desc": "49만9천원 패키지 총비용", "url": "https://blog.naver.com/picknote012/224532614977" },
+  { "cat": "travel", "num": "T04", "img": "img/tr_danang.jpg", "title": "다낭·호이안 3박5일 패키지", "desc": "바나힐·호이안 예약법 총정리", "url": "https://blog.naver.com/picknote012/224521002018" }
+]

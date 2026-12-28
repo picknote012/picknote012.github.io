@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+<title>고르고, 쓰고, 남기는 곳 · PICKNOTE012</title>
+<meta name="description" content="PICKNOTE012 추천 잇템 & 여행 셀렉트 링크 모음" />
+<meta property="og:title" content="고르고, 쓰고, 남기는 곳" />
+<meta property="og:description" content="PICKNOTE012 추천 잇템 & 여행 셀렉트" />
+<meta property="og:image" content="banner.jpg" />
+<meta property="og:type" content="website" />
+<style>
+  :root {
+    --bg: #b8cfc9;
+    --card: #ffffff;
+    --ink: #1e2a27;
+    --muted: #586964;
+    --travel: #21688a;
+    --shadow: 0 8px 24px rgba(24, 40, 36, 0.10);
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", sans-serif;
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+  .wrap {
+    width: 100%;
+    max-width: 560px;
+    margin: 0 auto;
+    padding: 14px 14px calc(36px + env(safe-area-inset-bottom));
+  }
+  @media (min-width: 760px) {
+    .wrap { max-width: 760px; padding: 24px 20px 48px; }
+  }
+  .hero { position: relative; margin-bottom: 50px; }
+  .banner {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 22px;
+    display: block;
+    box-shadow: var(--shadow);
+    background: #dce8e4;
+  }
+  .avatar-wrap {
+    position: absolute;
+    left: 50%;
+    bottom: -42px;
+    transform: translateX(-50%);
+    width: 88px;
+    height: 88px;
+    border-radius: 50%;
+    padding: 4px;
+    background: #ffffff;
+    box-shadow: 0 8px 20px rgba(24, 40, 36, 0.16);
+  }
+  .avatar { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; display: block; }
+  .profile { text-align: center; padding: 4px 10px 0; }
+  .name { margin: 0; font-size: 22px; font-weight: 800; letter-spacing: -0.02em; }
+  .sub { margin: 6px 0 0; font-size: 13.5px; color: #364742; font-weight: 500; }
+  .socials { display: flex; justify-content: center; gap: 10px; margin-top: 14px; }
+  .icon-btn {
+    width: 44px; height: 44px; border-radius: 50%;
+    background: rgba(255,255,255,0.72); border: 1px solid rgba(255,255,255,0.9);
+    display: inline-flex; align-items: center; justify-content: center;
+    color: var(--ink); text-decoration: none;
+  }
+  .icon-btn:active { transform: scale(0.95); background: #fff; }
+  .icon-btn svg { width: 20px; height: 20px; }
+  .biz-row { margin-top: 12px; display: flex; justify-content: center; }
+  .biz-btn {
+    min-height: 44px; padding: 0 20px; border-radius: 999px;
+    border: 1px solid rgba(30,42,39,0.16); background: rgba(255,255,255,0.88);
+    color: var(--ink); font-size: 14px; font-weight: 700; font-family: inherit;
+    display: inline-flex; align-items: center; gap: 7px; cursor: pointer;
+    box-shadow: 0 4px 12px rgba(24,40,36,0.06);
+  }
+  .tip-pill {
+    width: 100%; margin: 18px 0 14px; padding: 13px 16px; min-height: 46px;
+    border-radius: 18px; background: rgba(255,255,255,0.46);
+    border: 1px solid rgba(255,255,255,0.68);
+    box-shadow: 0 5px 14px rgba(24,40,36,0.08);
+    text-align: center; font-family: inherit; font-size: 13.5px; font-weight: 800;
+    color: #9e2a1c; cursor: pointer; display: block;
+  }
+  .tip-pill span { color: var(--ink); font-weight: 700; }
+  .ftc-notice {
+    margin: -2px 0 14px; padding: 12px 14px; border-radius: 14px;
+    background: rgba(255,255,255,0.62); border: 1px solid rgba(30,42,39,0.12);
+    font-size: 13px; font-weight: 600; line-height: 1.55; color: #1e2a27;
+    text-align: center; word-break: keep-all;
+  }
+  .tabs-wrap { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; padding: 2px 0 8px; margin-bottom: 10px; }
+  .tab {
+    min-height: 44px; padding: 0 12px; border-radius: 999px;
+    border: 1px solid rgba(30,42,39,0.10); background: rgba(255,255,255,0.68);
+    color: #2f3f3a; font-size: 14.5px; font-weight: 800; font-family: inherit; cursor: pointer;
+  }
+  .tab.active { background: var(--ink); color: #ffffff; border-color: var(--ink); }
+  .tab.travel-tab.active { background: var(--travel); border-color: var(--travel); color: #ffffff; }
+  .search-box { margin-bottom: 16px; }
+  .search-input {
+    width: 100%; min-height: 44px; padding: 0 16px; border-radius: 14px;
+    border: 1px solid rgba(255,255,255,0.75); background: rgba(255,255,255,0.82);
+    font-size: 14.5px; font-family: inherit; color: var(--ink); outline: none;
+  }
+  .section-head { display: flex; align-items: center; justify-content: space-between; margin: 20px 2px 12px; }
+  .section-title { margin: 0; font-size: 15.5px; font-weight: 800; color: var(--ink); }
+  .section-title.travel { color: #164f6b; }
+  .section-count { font-size: 12.5px; font-weight: 700; color: #455954; background: rgba(255,255,255,0.52); padding: 4px 10px; border-radius: 999px; }
+  .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  @media (min-width: 760px) { .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; } }
+  .card {
+    display: flex; flex-direction: column; background: var(--card);
+    border-radius: 18px; overflow: hidden; text-decoration: none; color: inherit;
+    box-shadow: 0 6px 18px rgba(24, 40, 36, 0.08);
+    border: 1px solid rgba(255,255,255,0.9); min-width: 0;
+  }
+  .card:active { transform: scale(0.97); }
+  .card-img-wrap { position: relative; width: 100%; aspect-ratio: 1 / 1; background: #eef2f0; overflow: hidden; }
+  .card-img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .badge {
+    position: absolute; left: 8px; top: 8px; min-width: 30px; height: 24px; padding: 0 8px;
+    border-radius: 999px; display: inline-flex; align-items: center; justify-content: center;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; font-weight: 800;
+    background: rgba(30, 42, 39, 0.88); color: #ffffff;
+  }
+  .badge.travel { background: rgba(33, 104, 138, 0.94); }
+  .card-body { padding: 11px 11px 13px; text-align: center; display: flex; flex-direction: column; gap: 4px; flex: 1; justify-content: center; }
+  .card-title { font-size: 13.5px; font-weight: 800; line-height: 1.32; color: var(--ink); word-break: keep-all; }
+  .card-desc { font-size: 12px; font-weight: 500; line-height: 1.35; color: var(--muted); word-break: keep-all; }
+  .empty { text-align: center; padding: 36px 16px; background: rgba(255,255,255,0.52); border-radius: 18px; font-size: 14px; font-weight: 600; color: #455954; }
+  .footer { text-align: center; margin-top: 26px; font-size: 12px; color: #40534d; line-height: 1.5; }
+  .modal-bg {
+    position: fixed; inset: 0; background: rgba(20, 30, 27, 0.48);
+    display: none; align-items: flex-end; justify-content: center; z-index: 50;
+    padding: 16px 16px calc(16px + env(safe-area-inset-bottom));
+  }
+  .modal-bg.open { display: flex; }
+  .modal { width: 100%; max-width: 440px; background: #fff; border-radius: 22px; padding: 22px 20px 18px; text-align: center; }
+  .modal h3 { margin: 0 0 8px; font-size: 18px; font-weight: 800; }
+  .modal p { margin: 0 0 14px; font-size: 14px; line-height: 1.55; color: var(--muted); }
+  .tip-steps { text-align: left; background: #f5f8f7; border-radius: 14px; padding: 12px 14px; margin: 0 0 16px; font-size: 13.5px; line-height: 1.6; color: var(--ink); }
+  .tip-steps b { color: #164f6b; }
+  .modal-actions { display: flex; gap: 8px; }
+  .modal-actions a, .modal-actions button {
+    flex: 1; min-height: 46px; border-radius: 14px; border: none; font-family: inherit;
+    font-size: 14.5px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center;
+    text-decoration: none; cursor: pointer;
+  }
+  .btn-sub { background: #edf1ef; color: var(--ink); }
+  .btn-pri { background: var(--ink); color: #fff; }
+</style>
+<script src="config.js"></script>
+</head>
+<body>
+<div class="wrap">
+  <div class="hero">
+    <img class="banner" src="banner.jpg" alt="고르고, 쓰고, 남기는 곳 배너" />
+    <div class="avatar-wrap"><img class="avatar" src="avatar.jpg" alt="picknote012 프로필" /></div>
+  </div>
+  <div class="profile">
+    <h1 class="name">고르고, 쓰고, 남기는 곳</h1>
+    <p class="sub">PICKNOTE012 · 추천 템 &amp; 여행 셀렉트</p>
+    <div class="socials">
+      <a class="icon-btn" href="https://www.instagram.com/picknote012/" data-stat="social-instagram" aria-label="인스타그램">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+      </a>
+      <a class="icon-btn" href="https://m.blog.naver.com/picknote012" data-stat="social-blog" aria-label="네이버 블로그">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+      </a>
+    </div>
+    <div class="biz-row">
+      <button type="button" class="biz-btn" id="openBiz">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+        비즈니스 제안
+      </button>
+    </div>
+  </div>
+  <button type="button" class="tip-pill" id="openTip">
+    안 열리면 <span>↗</span> or <span>⋯</span> → 외부 브라우저에서 열기 ›
+  </button>
+  <div class="ftc-notice">
+    파트너스 활동을 통해 수익이 발생하는 링크가 포함되어 있습니다.<br />
+    해당 링크를 통해 상품을 구매할 경우 수수료가 지급됩니다
+  </div>
+  <div class="tabs-wrap" role="tablist" aria-label="카테고리">
+    <button type="button" class="tab active" data-cat="all" role="tab">전체</button>
+    <button type="button" class="tab" data-cat="item" role="tab">잇템</button>
+    <button type="button" class="tab travel-tab" data-cat="travel" role="tab">여행</button>
+  </div>
+  <div class="search-box">
+    <input type="search" class="search-input" id="searchInput" placeholder="번호(01, T01)·상품명·여행지 검색" aria-label="검색" />
+  </div>
+  <div id="content"></div>
+  <p class="footer">모든 상품·여행 카드에는 상세 비교 글과 링크가 연결돼 있어요.<br />© PICKNOTE012 · 고르고, 쓰고, 남기는 곳</p>
+</div>
+
+<div class="modal-bg" id="bizModal" role="dialog" aria-modal="true">
+  <div class="modal">
+    <h3>협업 · 비즈니스 제안</h3>
+    <p>제품 리뷰·콘텐츠 협업 문의는 인스타그램 DM(@picknote012)으로 편하게 남겨 주세요.</p>
+    <div class="modal-actions">
+      <button type="button" class="btn-sub" id="closeBiz">닫기</button>
+      <a class="btn-pri" href="https://www.instagram.com/picknote012/" data-stat="biz-instagram">인스타 열기</a>
+    </div>
+  </div>
+</div>
+
+<div class="modal-bg" id="tipModal" role="dialog" aria-modal="true">
+  <div class="modal">
+    <h3>외부 브라우저에서 여는 방법</h3>
+    <p>인스타·스레드 안에서 링크가 안 열리거나 쿠팡·네이버 앱 연결이 막힐 때는 이렇게 열어 보세요.</p>
+    <div class="tip-steps">
+      <div><b>1. 오른쪽 위 메뉴 누르기</b><br />아이폰은 <b>⋯</b> 또는 <b>↗</b>, 안드로이드는 <b>⋮</b> 버튼</div>
+      <div style="margin-top:8px;"><b>2. 외부 브라우저 선택</b><br /><b>「외부 브라우저에서 열기」</b> 또는 <b>「Safari / Chrome으로 열기」</b> 선택</div>
+      <div style="margin-top:8px;"><b>3. 다시 상품 카드 누르기</b><br />쿠팡·블로그가 바로 정상으로 열려요.</div>
+    </div>
+    <div class="modal-actions">
+      <button type="button" class="btn-pri" id="closeTip">알겠어요</button>
+    </div>
+  </div>
+</div>
+
+<script>
+const CFG = window.PICKNOTE_CONFIG || {};
+if (CFG.goatcounterCode) {
+  const s = document.createElement("script");
+  s.async = true;
+  s.src = "https://gc.zgo.at/count.js";
+  s.dataset.goatcounter = `https://${CFG.goatcounterCode}.goatcounter.com/count`;
+  document.head.appendChild(s);
+}
+if (CFG.ga4MeasurementId) {
+  const s = document.createElement("script");
+  s.async = true;
+  s.src = `https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(CFG.ga4MeasurementId)}`;
+  document.head.appendChild(s);
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function(){ dataLayer.push(arguments); };
+  gtag("js", new Date());
+  gtag("config", CFG.ga4MeasurementId);
+}
+function trackClick(id, title) {
+  try {
+    if (window.goatcounter && typeof window.goatcounter.count === "function") {
+      window.goatcounter.count({ path: "click/" + id, title: title || id, event: true });
+    }
+    if (typeof window.gtag === "function") {
+      window.gtag("event", "link_click", { link_id: id, link_title: title || id });
+    }
+  } catch {}
+}
+
+let ITEMS = [];
+let activeCat = "all";
+
+function cardHtml(it) {
+  const bClass = it.cat === "travel" ? "badge travel" : "badge";
+  const statId = `${it.cat}-${it.num.toLowerCase()}`;
+  return `
+    <a class="card" href="${it.url}" data-stat="${statId}" data-title="${it.title.replace(/"/g, "&quot;")}">
+      <div class="card-img-wrap">
+        <img class="card-img" src="${it.img}" alt="${it.num} ${it.title}" loading="lazy" />
+        <span class="${bClass}">${it.num}</span>
+      </div>
+      <div class="card-body">
+        <div class="card-title">${it.title}</div>
+        <div class="card-desc">${it.desc}</div>
+      </div>
+    </a>`;
+}
+
+function render() {
+  const rawQ = document.getElementById("searchInput").value.trim().toLowerCase();
+  const q = rawQ.replace(/^#/, "").replace(/번$/, "");
+  const qNum = /^\d+$/.test(q) ? q.padStart(2, "0") : null;
+  const content = document.getElementById("content");
+  const filtered = ITEMS.slice().reverse().filter(it => {
+    const matchCat = activeCat === "all" || it.cat === activeCat;
+    const hay = (it.num + " " + it.title + " " + it.desc).toLowerCase();
+    const numOnly = it.num.toLowerCase();
+    const matchQ = !q || hay.includes(q) || (qNum && (numOnly === qNum || numOnly === "t" + qNum));
+    return matchCat && matchQ;
+  });
+  if (!filtered.length) {
+    content.innerHTML = `<div class="empty">조건에 맞는 항목이 없어요. 번호나 다른 검색어로 찾아보세요.</div>`;
+    return;
+  }
+  if (activeCat === "all") {
+    const goods = filtered.filter(i => i.cat === "item");
+    const travels = filtered.filter(i => i.cat === "travel");
+    let html = "";
+    if (goods.length) html += `<div class="section-head"><h2 class="section-title">잇템</h2><span class="section-count">${goods.length}건</span></div><div class="grid">${goods.map(cardHtml).join("")}</div>`;
+    if (travels.length) html += `<div class="section-head"><h2 class="section-title travel">여행</h2><span class="section-count">${travels.length}건</span></div><div class="grid">${travels.map(cardHtml).join("")}</div>`;
+    content.innerHTML = html;
+  } else {
+    const isTravel = activeCat === "travel";
+    content.innerHTML = `<div class="section-head"><h2 class="section-title ${isTravel ? "travel" : ""}">${isTravel ? "여행" : "잇템"}</h2><span class="section-count">${filtered.length}건</span></div><div class="grid">${filtered.map(cardHtml).join("")}</div>`;
+  }
+}
+
+document.addEventListener("click", (e) => {
+  const a = e.target.closest("a[data-stat]");
+  if (a) trackClick(a.dataset.stat, a.dataset.title || a.getAttribute("aria-label") || a.dataset.stat);
+});
+document.querySelectorAll(".tab").forEach(btn => {
+  btn.addEventListener("click", () => {
+    activeCat = btn.dataset.cat;
+    document.querySelectorAll(".tab").forEach(b => b.classList.toggle("active", b === btn));
+    render();
+  });
+});
+document.getElementById("searchInput").addEventListener("input", render);
+
+const bizModal = document.getElementById("bizModal");
+document.getElementById("openBiz").addEventListener("click", () => bizModal.classList.add("open"));
+document.getElementById("closeBiz").addEventListener("click", () => bizModal.classList.remove("open"));
+bizModal.addEventListener("click", (e) => { if (e.target === bizModal) bizModal.classList.remove("open"); });
+
+const tipModal = document.getElementById("tipModal");
+document.getElementById("openTip").addEventListener("click", () => tipModal.classList.add("open"));
+document.getElementById("closeTip").addEventListener("click", () => tipModal.classList.remove("open"));
+tipModal.addEventListener("click", (e) => { if (e.target === tipModal) tipModal.classList.remove("open"); });
+
+fetch("items.json?v=" + Date.now()).then(r => r.json()).then(data => { ITEMS = data; render(); });
+</script>
+</body>
+</html>
