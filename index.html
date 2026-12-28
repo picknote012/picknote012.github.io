@@ -294,12 +294,12 @@ function render() {
     const goods = filtered.filter(i => i.cat === "item");
     const travels = filtered.filter(i => i.cat === "travel");
     let html = "";
-    if (goods.length) html += `<div class="section-head"><h2 class="section-title">잇템</h2><span class="section-count">${goods.length}건</span></div><div class="grid">${goods.map(cardHtml).join("")}</div>`;
-    if (travels.length) html += `<div class="section-head"><h2 class="section-title travel">여행</h2><span class="section-count">${travels.length}건</span></div><div class="grid">${travels.map(cardHtml).join("")}</div>`;
+    if (goods.length) html += `<div class="section-head"><h2 class="section-title">잇템</h2></div><div class="grid">${goods.map(cardHtml).join("")}</div>`;
+    if (travels.length) html += `<div class="section-head"><h2 class="section-title travel">여행</h2></div><div class="grid">${travels.map(cardHtml).join("")}</div>`;
     content.innerHTML = html;
   } else {
     const isTravel = activeCat === "travel";
-    content.innerHTML = `<div class="section-head"><h2 class="section-title ${isTravel ? "travel" : ""}">${isTravel ? "여행" : "잇템"}</h2><span class="section-count">${filtered.length}건</span></div><div class="grid">${filtered.map(cardHtml).join("")}</div>`;
+    content.innerHTML = `<div class="section-head"><h2 class="section-title ${isTravel ? "travel" : ""}">${isTravel ? "여행" : "잇템"}</h2></div><div class="grid">${filtered.map(cardHtml).join("")}</div>`;
   }
 }
 
